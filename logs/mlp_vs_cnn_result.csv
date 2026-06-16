@@ -1,0 +1,4 @@
+model,test_accuracy,note
+MLP,0.8722,Week 5 MLP result
+CNN Final,0.9061,Week 6 CNN final epoch result
+CNN Best,0.9097,Week 6 CNN best result at epoch 4
